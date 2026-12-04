@@ -207,13 +207,13 @@ def main():
         d.mkdir(parents=True, exist_ok=True)
         prev = seq[i - 1] if i > 0 else None
         nxt = seq[i + 1] if i + 1 < len(seq) else None
-        (d / "index.html").write_text(page(r, k, prev, nxt, version), encoding="utf-8", newline="\n")
+        (d / "index.html").write_bytes(page(r, k, prev, nxt, version).encode("utf-8"))
 
     urls = [SITE] + [f"{SITE}knyga/{s}/" for s in slugs]
     sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
-    (ROOT / "sitemap.xml").write_text(sitemap, encoding="utf-8", newline="\n")
+    (ROOT / "sitemap.xml").write_bytes(sitemap.encode("utf-8"))
     sys.stdout.reconfigure(encoding="utf-8")
     print(f"Sukurta {len(seq)} knygų puslapių ir sitemap.xml")
 

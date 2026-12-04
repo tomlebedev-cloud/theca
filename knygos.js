@@ -1497,6 +1497,15 @@ const RASYTOJAI = [
         spalva: "#6a3a4a",
         trumpai: "Nora supranta, kad santuokoje buvo tik graži lėlė.",
         aprasymas: "Kad išgelbėtų sergantį vyrą, Nora kadaise slapta pasiskolino pinigų, padirbusi parašą. Kai paslaptis iškyla, vyras Torvaldas rūpinasi tik savo reputacija. Nora išeina iš namų, trenkdama durimis – ši pabaiga sukrėtė to meto Europą."
+      },
+      {
+        pavadinimas: "Peras Giuntas",
+        originalas: "Peer Gynt",
+        metai: "1867",
+        zanras: "Drama",
+        spalva: "#4a6a3a",
+        trumpai: "Pagyrūnas ir svajotojas apkeliauja pasaulį, vis išsisukdamas nuo savęs paties.",
+        aprasymas: "Kaimo fantazuotojas Peras pagrobia svetimą nuotaką, patenka pas trolius, praturtėja svetimuose kraštuose ir viską praranda. Senatvėje grįžęs namo jis klausia, ar kada nors buvo savimi, o jo visą gyvenimą laukia Solveiga. Eiliuotoje dramoje susipina satyra, lyrika ir norvegų pasakos; muziką spektakliui sukūrė Edvardas Griegas."
       }
     ]
   },
@@ -1565,6 +1574,15 @@ const RASYTOJAI = [
         spalva: "#5a5a3a",
         trumpai: "Badaujantis jaunas rašytojas klaidžioja po Kristianiją.",
         aprasymas: "Bevardis pasakotojas mėgina pragyventi iš straipsnių, bet vis giliau grimzta į skurdą. Badas keičia jo nuotaikas, sukelia kliedesius, išdidumo ir pažeminimo priepuolius. Romanas beveik be siužeto, visas sutelktas į sąmonės virpesius."
+      },
+      {
+        pavadinimas: "Viktorija",
+        originalas: "Victoria",
+        metai: "1898",
+        zanras: "Romanas",
+        spalva: "#7a4a6a",
+        trumpai: "Malūnininko sūnaus ir dvarininko dukters meilė, kuriai vis kas nors sutrukdo.",
+        aprasymas: "Johanesas nuo vaikystės myli Viktoriją, ir ji myli jį, tačiau juos skiria luomas, išdidumas ir jos šeimos skolos. Johanesas tampa žinomu rašytoju, bet jų keliai vis prasilenkia. Trumpas lyriškas romanas – vienas gražiausių skandinavų literatūros pasakojimų apie neišsipildžiusią meilę."
       }
     ]
   },
@@ -1865,6 +1883,102 @@ const RASYTOJAI = [
         spalva: "#3a3a6a",
         trumpai: "Romanas, kurį galima skaityti įvairia tvarka – nuo pradžios iki galo arba šokinėjant per skyrius.",
         aprasymas: "Argentinietis Horacijus Oliveira Paryžiuje leidžia laiką su menininkų draugija ir mylimąja Mage, ieškodamas prasmės, kurios negali įvardyti, o vėliau grįžta į Buenos Aires. Autorius siūlo romaną skaityti dvejopai: įprasta tvarka arba pagal nurodytą skyrių seką. Knyga – maištas prieš sustabarėjusias visuomenės normas ir pačią romano formą."
+      }
+    ]
+  },
+
+  // ── Naujos šalys: Danija, Suomija, Indija, Latvija, Austrija ──
+  {
+    vardas: "Hans Christian Andersen",
+    gyvenimas: "1805–1875",
+    salis: "Danija",
+    apie: "Danų rašytojas, skandinavų literatūrinės pasakos pradininkas; jo gimimo diena minima kaip Tarptautinė vaikų knygos diena.",
+    knygos: [
+      {
+        pavadinimas: "Pasakos",
+        originalas: "Eventyr",
+        metai: "1835–1872",
+        zanras: "Trumpoji proza",
+        spalva: "#3a6a8a",
+        trumpai: "Bjaurusis ančiukas, Sniego karalienė, Undinėlė ir kiti visam pasauliui pažįstami veikėjai.",
+        aprasymas: "Pajuokiamas ančiukas užauga gulbe, mergaitė leidžiasi per ledus gelbėti draugo iš Sniego karalienės rūmų, o vaikas garsiai pasako, kad karalius nuogas. Andersenas rašė gyva šnekamąja kalba, o veikėjais paversdavo ir žaislus, ir kasdienius daiktus. Daug jo pasakų liūdnos, todėl suaugusieji jose randa ne mažiau nei vaikai."
+      }
+    ]
+  },
+  {
+    vardas: "Aleksis Kivi",
+    gyvenimas: "1834–1872",
+    salis: "Suomija",
+    apie: "Suomių rašytojas, prozos ir dramaturgijos suomių kalba pradininkas.",
+    knygos: [
+      {
+        pavadinimas: "Septyni broliai",
+        originalas: "Seitsemän veljestä",
+        metai: "1870",
+        zanras: "Romanas",
+        spalva: "#6a5a2a",
+        trumpai: "Septyni užsispyrę broliai bėga nuo mokslų ir tvarkos į miško glūdumą.",
+        aprasymas: "Našlaičiais likę Jukolos broliai nenori nei mokytis skaityti, nei paklusti kaimo tvarkai, todėl išsikrausto gyventi į mišką. Ten jie medžioja, pešasi, sudegina savo trobą ir gelbstisi nuo įsiutusių bulių, kol pamažu subręsta ir grįžta pas žmones. Humoro kupinas pasakojimas laikomas pirmuoju reikšmingu romanu suomių kalba."
+      }
+    ]
+  },
+  {
+    vardas: "Rabindranathas Tagorė",
+    gyvenimas: "1861–1941",
+    salis: "Indija",
+    apie: "Bengalų poetas, prozininkas ir mąstytojas, 1913 m. pirmasis ne europietis, gavęs Nobelio literatūros premiją.",
+    knygos: [
+      {
+        pavadinimas: "Gitandžali",
+        originalas: "গীতাঞ্জলি",
+        metai: "1910",
+        zanras: "Poezija",
+        spalva: "#a0622a",
+        trumpai: "Aukojimo giesmės – eilėraščiai apie Dievą, meilę ir gyvenimo prasmę.",
+        aprasymas: "Dainoms artimuose eilėraščiuose poetas kreipiasi į Dievą kaip į draugą, svečią ir mylimąjį, kurio laukia kasdieniuose darbuose ir gamtoje. Kančia ir mirtis čia priimamos ramiai, kaip gyvenimo dalis. Paties autoriaus parengtas angliškas rinkinio variantas išgarsino jį visame pasaulyje."
+      }
+    ]
+  },
+  {
+    vardas: "Janis Rainis",
+    gyvenimas: "1865–1929",
+    salis: "Latvija",
+    apie: "Latvių poetas, dramaturgas ir visuomenės veikėjas, kurį laiką dirbęs Vilniuje ir Panevėžyje.",
+    knygos: [
+      {
+        pavadinimas: "Pūsk, vėjeli!",
+        originalas: "Pūt, vējiņi!",
+        metai: "1913",
+        zanras: "Drama",
+        spalva: "#3a7a7a",
+        trumpai: "Daugavos laivininkas atplaukia piršlybų ir pamilsta našlaitę.",
+        aprasymas: "Išdidus laivininkas Uldis atvyksta ieškoti nuotakos, bet jo širdį patraukia ne turtinga dukra, o tyli, visų skriaudžiama našlaitė Baiba. Jo veržlumas susiduria su jos orumu, ir meilės istorija baigiasi tragiškai. Drama sukurta pagal latvių liaudies dainas, o jos pavadinimas – garsios dainos žodžiai."
+      }
+    ]
+  },
+  {
+    vardas: "Stefanas Zweigas",
+    gyvenimas: "1881–1942",
+    salis: "Austrija",
+    apie: "Austrų rašytojas, psichologinių novelių ir biografijų meistras, nuo nacių pasitraukęs į emigraciją.",
+    knygos: [
+      {
+        pavadinimas: "Nepažįstamosios laiškas",
+        originalas: "Brief einer Unbekannten",
+        metai: "1922",
+        zanras: "Trumpoji proza",
+        spalva: "#6a3a5a",
+        trumpai: "Rašytojas gauna laišką nuo moters, kuri mylėjo jį visą gyvenimą, o jis jos neprisimena.",
+        aprasymas: "Per savo gimtadienį garsus Vienos rašytojas atplėšia storą laišką be parašo. Jame moteris pasakoja, kaip pamilo jį dar būdama paauglė kaimynė, kaip jie buvo susitikę ir kaip jis kaskart jos nepažino. Novelė apie besąlygišką meilę ir žmogų, kuris pro ją praėjo nepastebėjęs."
+      },
+      {
+        pavadinimas: "Širdies nerimas",
+        originalas: "Ungeduld des Herzens",
+        metai: "1939",
+        zanras: "Romanas",
+        spalva: "#4a4a7a",
+        trumpai: "Jaunas karininkas iš gailesčio suteikia viltį paralyžiuotai merginai.",
+        aprasymas: "Prieš pat Pirmąjį pasaulinį karą leitenantas Hofmileris, nežinodamas apie Editos negalią, pakviečia ją šokti. Gėdos genamas jis ima ją lankyti, o ši jo gailestį palaiko meile. Kiekvienas silpnumo padiktuotas pažadas artina nelaimę. Romanas klausia, kuo tikra užuojauta skiriasi nuo noro greičiau atsikratyti svetimo skausmo."
       }
     ]
   }
