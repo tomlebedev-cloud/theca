@@ -1896,6 +1896,7 @@ const RASYTOJAI = [
     knygos: [
       {
         pavadinimas: "Pasakos",
+        skaityti: { url: "https://www.epaveldas.lt/preview?id=C10000140292", saltinis: "ePaveldas, 1904 m. leidimas" },
         originalas: "Eventyr",
         metai: "1835–1872",
         zanras: "Trumpoji proza",
